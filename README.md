@@ -1,4 +1,4 @@
-# Hi, I'm Brandon
+
 
  Passionate Developer |  Security Systems Builder |  AI & Automation Enthusiast  
 
@@ -6,10 +6,7 @@
 
 ## About Me
 -  Currently working on:
-  - Security Management Systems
-  - Smart Surveillance Systems
-  - Voice-Based PC Assistant
--  Learning:
+
   - Advanced Python
   - AI Integration
   - System Automation
